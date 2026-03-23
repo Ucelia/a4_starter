@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -O2 CMakeFiles/dalap.dir/src/nuwayo/indexer.cpp.o CMakeFiles/dalap.dir/src/nuwayo/main.cpp.o -o "/home/neeve/dsa/Assignment IV/a4_starter/bin/dalap" 

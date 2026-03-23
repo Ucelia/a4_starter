@@ -1,0 +1,3 @@
+/home/neeve/dsa/Assignment IV/a4_starter/build/CMakeFiles/dalap.dir
+/home/neeve/dsa/Assignment IV/a4_starter/build/CMakeFiles/edit_cache.dir
+/home/neeve/dsa/Assignment IV/a4_starter/build/CMakeFiles/rebuild_cache.dir
